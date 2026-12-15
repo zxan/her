@@ -2,6 +2,8 @@
 
 A single-page home for three standalone creative-coding experiences. The project pages are kept as independent HTML files and need no build step.
 
+**Live site:** <https://zxan.github.io/creative-code-reels-showcase/>
+
 ## Run locally
 
 From this directory, serve the files with any static web server, for example:
