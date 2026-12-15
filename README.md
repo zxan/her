@@ -1,6 +1,6 @@
 # her
 
-A quiet home for three standalone creative experiences. Each project opens from its own HTML file.
+A quiet home for four standalone creative experiences. Each project opens from its own HTML file.
 
 **Live site:** <https://zxan.github.io/her/>
 
@@ -19,5 +19,6 @@ Then open <http://localhost:8000>. Two experiences load Three.js from jsDelivr a
 - **The language of love** — a flower formed from phrases in 117 languages.
 - **Love, in a thousand particles** — birds transform into a heart of words.
 - **Code Sakura** — a cherry-blossom tree grows from code.
+- **Every word is you** — a stargazer lily woven from “I love you.”
 
-All three experiences can be opened directly from the landing page.
+All four experiences can be opened directly from the landing page.
